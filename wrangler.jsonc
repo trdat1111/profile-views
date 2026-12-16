@@ -8,7 +8,7 @@
       "binding": "DB",
       "database_name": "profile-views",
       // Filled in after `wrangler d1 create profile-views`. Not a secret.
-      "database_id": "00000000-0000-0000-0000-000000000000",
+      "database_id": "0a49399d-f600-4f22-b664-00fa2c256b5f",
       "migrations_dir": "migrations"
     }
   ],
