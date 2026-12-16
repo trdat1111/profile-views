@@ -1,0 +1,21 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "profile-views",
+  "main": "src/index.ts",
+  "compatibility_date": "2026-12-01",
+  "d1_databases": [
+    {
+      "binding": "DB",
+      "database_name": "profile-views",
+      // Filled in after `wrangler d1 create profile-views`. Not a secret.
+      "database_id": "00000000-0000-0000-0000-000000000000",
+      "migrations_dir": "migrations"
+    }
+  ],
+  "vars": {
+    // Comma-separated counter ids. Requests for any other id are ignored,
+    // so nobody can fill the database with junk ids.
+    "ALLOWED_IDS": "profile"
+  }
+  // STATS_KEY is a secret: `wrangler secret put STATS_KEY`
+}
